@@ -1,0 +1,23 @@
+{
+  "name": "admin-module",
+  "version": "1.0.0",
+  "description": "Admin module for Pet Service Management System",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "admin",
+    "pet-service",
+    "management"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^17.2.1"
+  }
+}
